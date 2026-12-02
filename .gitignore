@@ -8,9 +8,10 @@ venv/
 .venv/
 env/
 
-# Base de données locale (si vous ne voulez pas la partager en ligne)
+# Base de données locale
 *.db
 *.sqlite3
+
 
 # Fichiers de configuration des éditeurs de code
 .vscode/
