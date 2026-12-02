@@ -1,6 +1,8 @@
 import json
 import crards
 
+# Classe de gesstion des données
+
 
 def cardsCreator(donnees):
     liste_cartes = []
@@ -21,6 +23,19 @@ def cardsCreator(donnees):
 """============================================================================================"""
 
 import sqlite3
+
+def Is_Initialise():
+    conn = sqlite3.connect('card.db')
+    cur = conn.cursor()
+
+    result = bool(cur.execute(
+        "SELECT 1 FROM sqlite_master WHERE type='table' AND name='Cards'")
+                  .fetchone()
+    )
+
+    conn.close()
+    return result
+
 
 def initialise_table_card():
     conn = sqlite3.connect('card.db')

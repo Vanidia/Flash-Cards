@@ -1,3 +1,6 @@
+
+# Class de la class, lol
+
 class card:
     def __init__(self, Matiere, Question, Reponse):
         self.Matiere = Matiere
