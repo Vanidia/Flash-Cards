@@ -1,0 +1,17 @@
+# Fichiers temporaires et cache Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environnements virtuels
+venv/
+.venv/
+env/
+
+# Base de données locale (si vous ne voulez pas la partager en ligne)
+*.db
+*.sqlite3
+
+# Fichiers de configuration des éditeurs de code
+.vscode/
+.idea/
